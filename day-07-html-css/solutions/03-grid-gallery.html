@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Grid gallery</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px;
+      font-family: system-ui, sans-serif;
+      background: #f9fafb;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      display: block;
+    }
+
+    @media (max-width: 600px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Gallery</h1>
+  <section class="gallery">
+    <img src="https://placehold.co/300x200?text=Img+1" alt="Image 1" />
+    <img src="https://placehold.co/300x200?text=Img+2" alt="Image 2" />
+    <img src="https://placehold.co/300x200?text=Img+3" alt="Image 3" />
+    <img src="https://placehold.co/300x200?text=Img+4" alt="Image 4" />
+    <img src="https://placehold.co/300x200?text=Img+5" alt="Image 5" />
+    <img src="https://placehold.co/300x200?text=Img+6" alt="Image 6" />
+  </section>
+</body>
+</html>
